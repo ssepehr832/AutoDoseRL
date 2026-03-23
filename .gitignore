@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.qodo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+
+# Logs
+*.log
+tensorboard_logs/
